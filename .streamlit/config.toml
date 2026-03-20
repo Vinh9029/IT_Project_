@@ -1,0 +1,46 @@
+# =====================================================================
+# STREAMLIT CONFIGURATION
+# =====================================================================
+
+[theme]
+# Color scheme: 'light' or 'dark'
+base = "light"
+primaryColor = "#1f77b4"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f0f2f6"
+textColor = "#31333d"
+font = "sans serif"
+
+[client]
+# Show toolbar when hovering
+showErrorDetails = true
+showSidebarNavigation = true
+allowRunOnSave = true
+
+[logger]
+# Logging level: debug, info, warning, error, critical
+level = "info"
+
+[server]
+# Server settings
+port = 8501
+headless = true
+runOnSave = true
+maxUploadSize = 200
+maxMessageSize = 200
+enableXsrfProtection = true
+
+# SSL/TLS (optional)
+sslKeyFile = ""
+sslCertFile = ""
+
+[browser]
+# Browser settings
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[logger]
+level = "info"
+
+[client]
+toolbarMode = "viewer"
