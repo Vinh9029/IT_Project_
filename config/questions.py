@@ -14,28 +14,28 @@ ANSWER_OPTIONS = {
 # 2. PHQ-9 QUESTIONS (Depression Screening - 9 questions)
 # =====================================================================
 PHQ9_QUESTIONS = [
-    "Little interest or pleasure in doing things?",
-    "Feeling down, depressed, or hopeless?",
-    "Trouble falling or staying asleep, or sleeping too much?",
-    "Feeling tired or having little energy?",
-    "Poor appetite or overeating?",
-    "Feeling bad about yourself — or that you are a failure or have let yourself or your family down?",
-    "Trouble concentrating on things, such as reading the newspaper or watching television?",
-    "Moving or speaking so slowly that other people could have noticed? Or so fidgety or restless that you have been moving a lot more than usual?",
-    "Thoughts that you would be better off dead, or thoughts of hurting yourself in some way?"
+    "Little interest or pleasure in doing things?\n(Bạn có cảm thấy ít hứng thú hoặc niềm vui khi làm việc gì đó không?)    ",
+    "Feeling down, depressed, or hopeless?\n(Bạn có cảm thấy buồn bã, chán nản hoặc tuyệt vọng không?)",
+    "Trouble falling or staying asleep, or sleeping too much?\n(Bạn có gặp khó khăn khi đi vào giấc ngủ, duy trì giấc ngủ, hoặc ngủ quá nhiều không?)",
+    "Feeling tired or having little energy?\n(Bạn có cảm thấy mệt mỏi hoặc thiếu năng lượng không?)",
+    "Poor appetite or overeating?\n (Bạn có cảm thấy chán ăn hoặc ăn quá nhiều không?)",
+    "Feeling bad about yourself — or that you are a failure or have let yourself or your family down?\n(Bạn có cảm thấy tệ về bản thân - hoặc rằng bạn là một thất bại hoặc đã làm bản thân hoặc gia đình thất vọng không?)",
+    "Trouble concentrating on things, such as reading the newspaper or watching television?\n(Bạn có gặp khó khăn khi tập trung vào việc gì đó, như đọc báo hoặc xem ti vi không?)",
+    "Moving or speaking so slowly that other people could have noticed? Or so fidgety or restless that you have been moving a lot more than usual?\n(Bạn có di chuyển hoặc nói chậm đến mức người khác có thể nhận thấy? Hoặc quá bất an hoặc bồn chồn đến mức bạn đã di chuyển nhiều hơn bình thường không?)",
+    "Thoughts that you would be better off dead, or thoughts of hurting yourself in some way?\n(Bạn có suy nghĩ rằng bạn sẽ tốt hơn nếu chết, hoặc suy nghĩ về việc gây hại cho bản thân theo một cách nào đó không?)"
 ]
 
 # =====================================================================
 # 3. GAD-7 QUESTIONS (Anxiety Screening - 7 questions)
 # =====================================================================
 GAD7_QUESTIONS = [
-    "Feeling nervous, anxious, or on edge?",
-    "Not being able to stop or control worrying?",
-    "Worrying too much about different things?",
-    "Trouble relaxing?",
-    "Being so restless that it is hard to sit still?",
-    "Becoming easily annoyed or irritable?",
-    "Feeling afraid as if something awful might happen?"
+    "Feeling nervous, anxious, or on edge?\n(Bạn có cảm thấy lo lắng, bồn chồn hoặc căng thẳng không?)",
+    "Not being able to stop or control worrying?\n(Bạn có không thể ngừng hoặc kiểm soát việc lo lắng không?)",
+    "Worrying too much about different things?\n(Bạn có lo lắng quá nhiều về những điều khác nhau không?)",
+    "Trouble relaxing?\n(Bạn có gặp khó khăn khi thư giãn không?)",
+    "Being so restless that it is hard to sit still?\n(Bạn có quá bất an đến mức khó ngồi yên không?)",
+    "Becoming easily annoyed or irritable?\n(Bạn có dễ bị làm phiền hoặc bực bội không?)",
+    "Feeling afraid as if something awful might happen?\n(Bạn có cảm thấy sợ hãi như thể điều gì đó tệ hại có thể xảy ra không?)"
 ]
 
 # =====================================================================
