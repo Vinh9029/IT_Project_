@@ -14,28 +14,28 @@ ANSWER_OPTIONS = {
 # 2. PHQ-9 QUESTIONS (Depression Screening - 9 questions)
 # =====================================================================
 PHQ9_QUESTIONS = [
-    "1. Little interest or pleasure in doing things?",
-    "2. Feeling down, depressed, or hopeless?",
-    "3. Trouble falling or staying asleep, or sleeping too much?",
-    "4. Feeling tired or having little energy?",
-    "5. Poor appetite or overeating?",
-    "6. Feeling bad about yourself — or that you are a failure or have let yourself or your family down?",
-    "7. Trouble concentrating on things, such as reading the newspaper or watching television?",
-    "8. Moving or speaking so slowly that other people could have noticed? Or so fidgety or restless that you have been moving a lot more than usual?",
-    "9. Thoughts that you would be better off dead, or thoughts of hurting yourself in some way?"
+    "Little interest or pleasure in doing things?",
+    "Feeling down, depressed, or hopeless?",
+    "Trouble falling or staying asleep, or sleeping too much?",
+    "Feeling tired or having little energy?",
+    "Poor appetite or overeating?",
+    "Feeling bad about yourself — or that you are a failure or have let yourself or your family down?",
+    "Trouble concentrating on things, such as reading the newspaper or watching television?",
+    "Moving or speaking so slowly that other people could have noticed? Or so fidgety or restless that you have been moving a lot more than usual?",
+    "Thoughts that you would be better off dead, or thoughts of hurting yourself in some way?"
 ]
 
 # =====================================================================
 # 3. GAD-7 QUESTIONS (Anxiety Screening - 7 questions)
 # =====================================================================
 GAD7_QUESTIONS = [
-    "1. Feeling nervous, anxious, or on edge?",
-    "2. Not being able to stop or control worrying?",
-    "3. Worrying too much about different things?",
-    "4. Trouble relaxing?",
-    "5. Being so restless that it is hard to sit still?",
-    "6. Becoming easily annoyed or irritable?",
-    "7. Feeling afraid as if something awful might happen?"
+    "Feeling nervous, anxious, or on edge?",
+    "Not being able to stop or control worrying?",
+    "Worrying too much about different things?",
+    "Trouble relaxing?",
+    "Being so restless that it is hard to sit still?",
+    "Becoming easily annoyed or irritable?",
+    "Feeling afraid as if something awful might happen?"
 ]
 
 # =====================================================================
@@ -150,25 +150,29 @@ HIGH_RISK_QUESTIONS = [
 # 6. SUPPORTING INFORMATION
 # =====================================================================
 CRISIS_RESOURCES = {
-    "general": {
-        "description": "Crisis Support Resources",
-        "resources": [
-            "National Suicide Prevention Lifeline: 988 (US)",
-            "Crisis Text Line: Text HOME to 741741",
-            "International Association for Suicide Prevention: https://www.iasp.info/resources/Crisis_Centres/",
-        ]
+    "hotline": "National Suicide Prevention Lifeline: 988 (US) | Crisis Text Line: Text HOME to 741741",
+    "website": "https://www.iasp.info/resources/Crisis_Centres/",
+    "international": {
+        "United States": "988 (Suicide & Crisis Lifeline)",
+        "United Kingdom": "116 123 (Samaritans)",
+        "Canada": "1-833-456-4566 (Canada Suicide Prevention Service)",
+        "Australia": "13 11 14 (Lifeline)",
+        "India": "+91-899-900-0019 (iCall)",
+        "Vietnam": "1800 1080 (Tổng đài tư vấn Sức khỏe Tâm thần)"
     }
 }
 
 # Mapping of 7 mental health labels (from BERT model)
+# MUST match the training dataset labels exactly
+# From Kaggle training log: {'anxiety': 0, 'bipolar': 1, 'depression': 2, 'normal': 3, 'personality disorder': 4, 'stress': 5, 'suicidal': 6}
 MENTAL_HEALTH_LABELS = {
-    0: "Stress Management",
-    1: "Sleep Disorders",
-    2: "Anxiety Disorders",
-    3: "PTSD",
-    4: "Depression",
-    5: "OCD",
-    6: "Bipolar Disorder"
+    0: "Anxiety",
+    1: "Bipolar",
+    2: "Depression",
+    3: "Normal",
+    4: "Personality Disorder",
+    5: "Stress",
+    6: "Suicidal"
 }
 
 # Reverse mapping for reference

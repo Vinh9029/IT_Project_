@@ -17,14 +17,16 @@ except ImportError:
     )
 
 # Define the 7 mental health labels
+# MUST match the training dataset labels exactly
+# From Kaggle training log: {'anxiety': 0, 'bipolar': 1, 'depression': 2, 'normal': 3, 'personality disorder': 4, 'stress': 5, 'suicidal': 6}
 MENTAL_HEALTH_LABELS = {
-    0: "Stress Management",
-    1: "Sleep Disorders",
-    2: "Anxiety Disorders",
-    3: "PTSD",
-    4: "Depression",
-    5: "OCD",
-    6: "Bipolar Disorder"
+    0: "Anxiety",
+    1: "Bipolar",
+    2: "Depression",
+    3: "Normal",
+    4: "Personality Disorder",
+    5: "Stress",
+    6: "Suicidal"
 }
 
 
@@ -40,14 +42,14 @@ class BertLabelPredictor:
         
         Args:
             model_path (str): Đường dẫn tới thư mục chứa BERT model
-                             Default: project_root/data/bert_model
+                             Default: project_root/models/bert/bert_model_full
             device (str): 'cuda' hoặc 'cpu'
                          Default: auto-detect
         """
         if model_path is None:
             # Use relative path from project root
             project_root = Path(__file__).parent.parent
-            model_path = project_root / "data" / "bert_model"
+            model_path = project_root / "models" / "bert" / "bert_model_full"
         else:
             model_path = Path(model_path)
         

@@ -74,15 +74,30 @@ SVM_MODEL_PATH = f"{MODELS_BASE_PATH}/svm/svm_model_full.pkl"
 LSTM_MODEL_PATH = f"{MODELS_BASE_PATH}/lstm/lstm_model_full.pt"
 BERT_TRAINED_MODEL_PATH = f"{MODELS_BASE_PATH}/bert"
 
+# MODEL_PATHS dict for easy access
+MODEL_PATHS = {
+    'base_path': MODELS_BASE_PATH,
+    'svm': SVM_MODEL_PATH,
+    'lstm': LSTM_MODEL_PATH,
+    'bert': BERT_TRAINED_MODEL_PATH,
+    'models': {
+        'svm': SVM_MODEL_PATH,
+        'lstm': LSTM_MODEL_PATH,
+        'bert': BERT_TRAINED_MODEL_PATH,
+    }
+}
+
 # 7 Mental Health Classifications (Output Labels)
+# MUST match the training dataset labels exactly
+# From Kaggle training log: {'anxiety': 0, 'bipolar': 1, 'depression': 2, 'normal': 3, 'personality disorder': 4, 'stress': 5, 'suicidal': 6}
 MENTAL_HEALTH_LABELS = {
-    0: "Stress Management",
-    1: "Sleep Disorders",
-    2: "Anxiety Disorders",
-    3: "PTSD",
-    4: "Depression",
-    5: "OCD",
-    6: "Bipolar Disorder"
+    0: "Anxiety",
+    1: "Bipolar",
+    2: "Depression",
+    3: "Normal",
+    4: "Personality Disorder",
+    5: "Stress",
+    6: "Suicidal"
 }
 
 # ===== DATABASE CONSTANTS =====
@@ -118,29 +133,29 @@ SEVERITY_MESSAGES = {
 
 # ===== RECOMMENDATION MESSAGES =====
 RECOMMENDATIONS = {
-    "Normal": [
-        "✅ Continue your current healthy practices",
-        "💪 Maintain regular exercise and social activities",
-        "😴 Keep a healthy sleep routine",
-        "🧘 Practice mindfulness or meditation for prevention"
+    0: [  # Normal
+        {"title": "Continue Healthy Practices", "description": "✅ Continue your current healthy habits and lifestyle"},
+        {"title": "Maintain Activity", "description": "💪 Keep regular exercise and social activities"},
+        {"title": "Sleep Hygiene", "description": "😴 Maintain a consistent, healthy sleep routine"},
+        {"title": "Preventive Mindfulness", "description": "🧘 Practice mindfulness or meditation for mental wellness"}
     ],
-    "Mild": [
-        "✨ Try journaling to process your thoughts",
-        "🚶 Increase physical activity - walks, yoga, or sports",
-        "🗣️ Talk to friends, family, or a counselor",
-        "📚 Learn relaxation techniques - breathing exercises, progressive muscle relaxation"
+    1: [  # Mild
+        {"title": "Journal Your Thoughts", "description": "✨ Try journaling to express and process your feelings"},
+        {"title": "Increase Physical Activity", "description": "🚶 Engage in regular exercise - walks, yoga, or sports"},
+        {"title": "Seek Social Support", "description": "🗣️ Talk to friends, family, or consider a counselor"},
+        {"title": "Learn Relaxation Techniques", "description": "📚 Practice breathing exercises or progressive muscle relaxation"}
     ],
-    "Moderate": [
-        "🏥 Consider consulting a mental health professional (therapist, counselor, psychiatrist)",
-        "💊 Ask doctor about potential treatment options",
-        "🧠 Start cognitive behavioral therapy (CBT) or similar evidence-based therapy",
-        "🤝 Connect with support groups for your specific condition"
+    2: [  # Moderate
+        {"title": "Professional Consultation", "description": "🏥 Consider consulting a therapist, counselor, or psychiatrist"},
+        {"title": "Medical Evaluation", "description": "💊 Ask your doctor about potential treatment options"},
+        {"title": "Evidence-Based Therapy", "description": "🧠 Start Cognitive Behavioral Therapy (CBT) or similar approaches"},
+        {"title": "Support Communities", "description": "🤝 Join support groups for your specific condition"}
     ],
-    "Severe": [
-        "🚨 URGENT: Contact a mental health professional immediately",
-        "📞 Call a crisis hotline if in immediate danger",
-        "🏥 Consider seeking inpatient treatment if recommended",
-        "🆘 Reach out to emergency services if you're at risk"
+    3: [  # Severe
+        {"title": "URGENT: Seek Professional Help", "description": "🚨 Contact a mental health professional immediately"},
+        {"title": "Crisis Support", "description": "📞 Call a crisis hotline if you're in immediate danger"},
+        {"title": "Inpatient Treatment", "description": "🏥 Consider inpatient or intensive treatment programs"},
+        {"title": "Emergency Services", "description": "🆘 Contact emergency services if you're at risk of self-harm"}
     ]
 }
 

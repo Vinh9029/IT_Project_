@@ -74,7 +74,13 @@ def calculate_baseline_profile(phq9_answers, gad7_answers):
     gad7_level_num, gad7_label = get_severity_level(gad7_score, "GAD7")
     
     # Quy tắc Max Severity: Lấy mức độ cao nhất + xác định vấn đề chính
-    if phq9_level_num >= gad7_level_num:
+    # Special case: Nếu cả hai đều Normal, không cần xác định primary issue
+    if phq9_level_num == 0 and gad7_level_num == 0:
+        # Cả hai đều Normal
+        baseline_level_numeric = 0
+        overall_baseline_level = "Normal"
+        primary_issue = "None"  # Không có vấn đề chính
+    elif phq9_level_num >= gad7_level_num:
         baseline_level_numeric = phq9_level_num
         overall_baseline_level = phq9_label
         primary_issue = "Depression"
