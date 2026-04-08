@@ -1,3 +1,5 @@
 .venv/
 data/
 models/
+RAG-LLM/
+__pycache__/
